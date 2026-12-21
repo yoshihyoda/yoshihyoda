@@ -10,10 +10,10 @@ Building [WorldFlux](https://worldflux.ai) full-time in the Bay Area: offline re
 
 | Project | What it does | Link |
 |---|---|---|
-| `worldflux-cli` (`v2.6.0`) | Pure-Python offline log auditor and PR diff CLI (Apache-2.0, zero required runtime deps) | [PyPI](https://pypi.org/project/worldflux-cli/) |
-| `safety-gate-action` (`@v1`) | GitHub Action CI gate wrapping `worldflux-cli` | [GitHub](https://github.com/worldflux/safety-gate-action) |
+| `worldflux-cli` | Pure-Python offline log auditor & PR diff CLI (`v2.6.0`, Apache-2.0, zero required deps) | [PyPI](https://pypi.org/project/worldflux-cli/) |
+| `safety-gate-action` | GitHub Action CI gate wrapping `worldflux-cli` (`@v1`) | [GitHub](https://github.com/worldflux/safety-gate-action) |
 | `worldflux.ai/audit` | Client-side browser inspector sharing bit-for-bit CLI SHA-256 digests | [Live](https://worldflux.ai/audit) |
-| `WorldFlux/demo` | Live CLI inspection on public LeRobot datasets | [HF Space](https://huggingface.co/spaces/WorldFlux/demo) |
+| `WorldFlux/demo` | Live CLI inspection on public LeRobot datasets | [HF&nbsp;Space](https://huggingface.co/spaces/WorldFlux/demo) |
 
 ### Quickstart
 

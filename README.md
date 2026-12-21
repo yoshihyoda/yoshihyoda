@@ -1,34 +1,23 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img alt="Yoshi Hyoda - Founder at WorldFlux" src="./assets/hero-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg">
+  <img alt="Yoshi Hyoda - Offline CI for robots and physical AI" src="./assets/masthead-dark.svg" width="100%">
 </picture>
 
-Building [WorldFlux](https://worldflux.ai) full-time in the Bay Area: offline regression CI for ROS 2 logs (`.mcap`, `.db3`, `.bag`) and LeRobot datasets (`.parquet`). Teams run diffs inside GitHub Actions to catch timestamp gaps and behavior regressions without uploading logs anywhere.
+<br>
 
-### Shipped
+I build deterministic verification tools at [WorldFlux](https://worldflux.ai) so robotics teams can diff ROS 2 logs (`.mcap`, `.db3`, `.bag`) and LeRobot datasets (`.parquet`) inside GitHub Actions without sending telemetry to the cloud.
 
-| Project | What it does | Link |
-|---|---|---|
-| `worldflux-cli` | Pure-Python offline log auditor & PR diff CLI (`v2.6.0`, Apache-2.0, zero required deps) | [PyPI](https://pypi.org/project/worldflux-cli/) |
-| `safety-gate-action` | GitHub Action CI gate wrapping `worldflux-cli` (`@v1`) | [GitHub](https://github.com/worldflux/safety-gate-action) |
-| `worldflux.ai/audit` | Client-side browser inspector sharing bit-for-bit CLI SHA-256 digests | [Live](https://worldflux.ai/audit) |
-| `WorldFlux/demo` | Live CLI inspection on public LeRobot datasets | [HF&nbsp;Space](https://huggingface.co/spaces/WorldFlux/demo) |
+- [**worldflux-cli**](https://pypi.org/project/worldflux-cli/) (`v2.6.0`) - pure-Python offline log auditor and PR diff CLI (Apache-2.0, zero required runtime deps)
+- [**safety-gate-action**](https://github.com/worldflux/safety-gate-action) (`@v1`) - GitHub Action CI gate wrapping `worldflux-cli`
+- [**worldflux.ai/audit**](https://worldflux.ai/audit) - client-side browser inspector sharing bit-for-bit CLI SHA-256 digests
+- [**WorldFlux/demo**](https://huggingface.co/spaces/WorldFlux/demo) - live CLI inspection Space on public LeRobot datasets
 
-### Quickstart
-
-```bash
+```sh
 pip install worldflux-cli
 wflux quickstart --demo --format text
-wflux diff ./main.mcap ./pr.mcap --fail-on regression-or-incomparable
 ```
 
-### Background
+Previously software engineer at **JPYC** (GCP automation, Solidity, Rust) and **JDSC** (Go, TypeScript, Python) while studying at Keio University. Moved from Tokyo to the Bay Area in late 2024.
 
-- **WorldFlux**: Founder (Dec 2024 - present, Bay Area)
-- **JPYC**: Software Engineer (GCP workflow automation, Solidity, Rust/Solana, TypeScript)
-- **JDSC**: Software Engineer (Go, TypeScript, Python production systems) · Keio University (B.A. 2022)
-
----
-
-[worldflux.ai](https://worldflux.ai) · [PyPI](https://pypi.org/project/worldflux-cli/) · [Hugging Face](https://huggingface.co/WorldFlux) · [X](https://x.com/yoshi_flux) · [LinkedIn](https://www.linkedin.com/in/yoshi-hyoda) · [Calendly](https://calendly.com/yoshihyoda/yoshitaka-30min-meeting)
+<sub>[worldflux.ai](https://worldflux.ai) &nbsp;·&nbsp; [pypi](https://pypi.org/project/worldflux-cli/) &nbsp;·&nbsp; [huggingface](https://huggingface.co/WorldFlux) &nbsp;·&nbsp; [x](https://x.com/yoshi_flux) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/yoshi-hyoda) &nbsp;·&nbsp; [calendly](https://calendly.com/yoshihyoda/yoshitaka-30min-meeting)</sub>

@@ -20,4 +20,4 @@ wflux quickstart --demo --format text
 
 Previously software engineer at **JPYC** (GCP automation, Solidity, Rust) and **JDSC** (Go, TypeScript, Python) while studying at Keio University. Moved from Tokyo to the Bay Area in late 2024.
 
-<sub>[worldflux.ai](https://worldflux.ai) &nbsp;·&nbsp; [pypi](https://pypi.org/project/worldflux-cli/) &nbsp;·&nbsp; [huggingface](https://huggingface.co/WorldFlux) &nbsp;·&nbsp; [x](https://x.com/yoshi_flux) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/yoshi-hyoda) &nbsp;·&nbsp; [calendly](https://calendly.com/yoshihyoda/yoshitaka-30min-meeting)</sub>
+<sub>[worldflux.ai](https://worldflux.ai) &nbsp;·&nbsp; [pypi](https://pypi.org/project/worldflux-cli/) &nbsp;·&nbsp; [huggingface](https://huggingface.co/WorldFlux) &nbsp;·&nbsp; [x](https://x.com/yoshi_flux) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/yoshi-hyoda) &nbsp;·&nbsp; [cal.com](https://cal.com/yoshihyoda-worldfluxai/30min)</sub>
